@@ -318,6 +318,7 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 **By contributing to this project, you agree to release your
 contributions under the same license.**
 
+**This is NOT the official Heretic only an archive made to keep that project secured**
 
 &nbsp;
 
